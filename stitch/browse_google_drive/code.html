@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luminous Admin - Google Drive Import</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;family=Manrope:wght@300;400;500;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#e3c467",
+              "surface-container-highest": "#e4e2e1",
+              "secondary": "#735c03",
+              "on-surface-variant": "#4d4635",
+              "inverse-primary": "#e9c349",
+              "on-secondary-fixed-variant": "#574500",
+              "on-primary-container": "#554300",
+              "surface": "#fcf9f8",
+              "surface-bright": "#fcf9f8",
+              "tertiary-container": "#b7b2ad",
+              "tertiary": "#615e59",
+              "surface-container-high": "#eae7e7",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1c1c",
+              "primary": "#735c00",
+              "on-secondary": "#ffffff",
+              "inverse-surface": "#303030",
+              "surface-dim": "#dcd9d9",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#474541",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "surface-tint": "#735c00",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "secondary-container": "#fddd7d",
+              "secondary-fixed": "#ffe086",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#574500",
+              "surface-container-low": "#f6f3f2",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#e7e2dc",
+              "on-primary-fixed": "#241a00",
+              "on-secondary-container": "#776008",
+              "background": "#fcf9f8",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-secondary-fixed": "#231b00",
+              "surface-container": "#f0eded",
+              "on-surface": "#1b1c1c",
+              "primary-fixed-dim": "#e9c349",
+              "outline": "#7f7663",
+              "outline-variant": "#d0c5af",
+              "on-tertiary-fixed": "#1d1b18",
+              "primary-fixed": "#ffe088",
+              "primary-container": "#d4af37",
+              "error": "#ba1a1a"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .vellum-overlay {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(208, 197, 175, 0.1);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-6 h-20 bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-md border-b border-[#d0c5af]/15 shadow-[0px_10px_30px_rgba(115,92,0,0.04)]">
+<div class="flex items-center gap-4 w-full">
+<button class="p-2 duration-300 ease-in-out hover:opacity-80 hover:bg-[#f0eded] rounded-full">
+<span class="material-symbols-outlined text-[#735c00] dark:text-[#d4af37]">arrow_back</span>
+</button>
+<h1 class="font-['Noto_Serif'] text-xl italic text-[#735c00] dark:text-[#d4af37] tracking-wide">Luminous Admin</h1>
+<div class="ml-auto flex items-center gap-4">
+<div class="hidden md:flex gap-6 mr-6">
+<span class="font-['Noto_Serif'] font-light tracking-wide text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 cursor-pointer duration-300 ease-in-out hover:opacity-80">Dashboard</span>
+<span class="font-['Noto_Serif'] font-light tracking-wide text-[#735c00] dark:text-[#d4af37] font-semibold cursor-pointer">Upload</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant/20 flex items-center justify-center overflow-hidden">
+<img alt="Admin Profile" class="w-full h-full object-cover" data-alt="professional portrait of a creative director in a minimalist studio setting with warm natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY9RHJ0III9j8bKUKcSNNhcAJLnGlkjs_3cy5qNlphVH7UIhrXm4qlBYtQqIgr9FEqHfbD71LF7f1fKpbBQo_tzP9eXkF4qkVnB6q0-NufqOcw8-llXMQvn0_NbRpoxxwn1TheuUvjtE8Oi_HkpWjT9rfsk_1G09EsWd3LNJHW0GCegBdejyz3WZRVRU3TH2QbefNXCekMHdoZvDNwIjHO09fOB4YEfnc-RG_caCU3EgFHGIAOGp7dRVVXghUiSprfnhGik1fNzteh"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-28 px-6 max-w-7xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<span class="font-label text-secondary text-sm tracking-[0.15rem] uppercase mb-4 block">Archival Source</span>
+<h2 class="font-headline text-5xl md:text-6xl text-on-surface font-light leading-tight">Google Drive <br/><span class="italic text-primary">Collections</span></h2>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 rounded-full border border-outline-variant/40 font-label text-sm tracking-widest text-primary hover:bg-surface-container-low transition-colors">
+                        REFRESH LIBRARY
+                    </button>
+</div>
+</div>
+</section>
+<!-- Search & Filter Bar (No-Line Principle) -->
+<section class="mb-12 bg-surface-container-low p-2 rounded-full flex items-center gap-4 max-w-xl">
+<div class="pl-4">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="bg-transparent border-none focus:ring-0 font-body text-on-surface w-full placeholder:text-outline/60" placeholder="Search folders or assets..." type="text"/>
+</section>
+<!-- Bento Grid Folder/File View -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Folder Sidebar / Small Grid -->
+<div class="md:col-span-4 flex flex-col gap-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0px_20px_40px_rgba(115,92,0,0.03)] border border-outline-variant/10">
+<h3 class="font-label text-xs tracking-[0.2rem] uppercase text-secondary mb-6">Recent Folders</h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">folder</span>
+<span class="font-body text-sm font-medium">Summer Weddings 2024</span>
+<span class="ml-auto text-xs text-outline">128 items</span>
+</li>
+<li class="flex items-center gap-4 p-3 rounded-xl bg-surface-container-low border border-outline-variant/20 cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-body text-sm font-semibold">Editorial Shoots</span>
+<span class="ml-auto text-xs text-outline">42 items</span>
+</li>
+<li class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">folder</span>
+<span class="font-body text-sm font-medium">Client Archives</span>
+<span class="ml-auto text-xs text-outline">1.2k items</span>
+</li>
+</ul>
+</div>
+<div class="relative rounded-xl overflow-hidden aspect-[4/5] group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="high-end wedding reception with white flowers and champagne glasses in soft focus ethereal lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2mgsJupE3pC7XctTAUvTBs8LiCDBCybOA7qGShe61vjsIg5NUPWb1DWWXPPWaTbRu8g_qlePr9iN20pdLk8997u0jhmH0Xi6l5DlaWresDf7iCKjv9aUr3vL1X2e0aMjeGVBAMAQAHkU1SFfYWnlnt-6VCeqzk-qFwhKamHo7LQNYtslA7pXuM2nXJDNwmPeW4sExm5fUSxLhpLLA_dIw2i50ZWXSSrVhzt9LnmcLxDTHU6WSsF-1_hio3wALljauwXwgtM2WxzMx"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 vellum-overlay p-6 rounded-xl">
+<p class="font-headline text-lg italic text-on-surface mb-1">Curation Tip</p>
+<p class="font-body text-xs leading-relaxed text-on-surface-variant">Select high-resolution RAW files for the best archival print quality in your Luminous gallery.</p>
+</div>
+</div>
+</div>
+<!-- Main Thumbnails Grid (Asymmetric feel) -->
+<div class="md:col-span-8">
+<div class="flex items-center justify-between mb-8 px-2">
+<h3 class="font-headline text-2xl italic">Editorial Shoots</h3>
+<button class="font-label text-[10px] tracking-[0.15rem] uppercase text-primary border-b border-primary/30 pb-1">Select All</button>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Image Card 1 -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="close-up of elegant wedding rings on a silk fabric with soft golden morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBixGZlwjIwDc83J_BtEf2q8CIqZpxAhWbAqf-nBVg9bG2s_LFjynOkZx-2G27S3KlHRTFIqD8hjeg77A4yud2jxtTptcD001csI_OAMlB6bNKf71URoyitDRncTHU8j9-BhzkJG34Fk__abwrLVewucDzAyaMepdHjcDhbkNDfS1MmZvtp1cxKz5rVpHuGqvHVzgrsp65sN7xjQgVYGRvX0ZelJDlORrYZrGrPHlnJlWySYkYqFvF2sd2f4Ekd6WbAnBA-tGCzkLiM"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/80 bg-primary shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<!-- Image Card 2 -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="ethereal portrait of a bride in a lace veil standing in a sunlit garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJtZHtNvVYZI3qfqjc8WXG2BRoLWgTZ-U-sSK5hA2V3TsvBlgN2oYC1NrpfJot41CSu4SS3X2uAGktla5Ph5y_XeAcCWdnNN-RJR9iwNmc7Z9wjGIQJkZFz_7lAfedrLX8xvOLhwahXi8TMer-F6zsPg2SkmSkB0yk2rrN3J2sqdlVKGC8UB2QUlCA35SfeiLjj15xkC4NYzAdeSOTuf8vEmmeKM4IUxjwTOBmHbeq6-IGkbeIdS4Eed8Z6WL424LYsJgeow986QCa"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/40 bg-white/20 backdrop-blur-md"></div>
+</div>
+<!-- Image Card 3 (Offset) -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container lg:mt-8">
+<img class="w-full h-full object-cover" data-alt="minimalist aesthetic of white peonies in a ceramic vase against a warm ivory wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYmJDCRGnu6V9hOI8v2lIQQwBck-aOasyM0qNFeUcTTBxHnaInHtm0IQSpDYuNFXUSZV8QoCnZf9B7S_sLUUaPuqEKREtQPLHkEX-2JzxCc-ilNBsSh1yd7AmF_qC_F4w0uYbLXHuxS7L9VJB00KwtdO5WIRzTWq5GYBVrYkh_jnfOVglV6smgZW8qzTZrxxQhnOf6UNqYHs0pHeyxRd6JOCmH3le6p693Sg5Cj2mlQR0F_CpLBgDacVehtpMR2GuvfnWxAUeyacDN"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/80 bg-primary shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<!-- Image Card 4 -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="fine art wedding photography of a vintage car decorated with flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP9YXGm7QAl15en6qKd_8FOfsaZDG5Is0s7Xtvvy9JdOwU162vaigddVyOwIgL5fwGzgV8Fu4ZBlHuTx22VkhkbWc8MI27hI-BZU0U9bOCaEp3oZ34Wg93auz1p0mgO_Snyhb6iSIGKhGdV0CHsBUo0dZHrkrHvq_OQA-1Y6o2JetDU-4K4HFkF4m77J7nn8UHSfVndtBVN8c063hfrCosVp9rsXRRLZhIFdRQNBhAu5TCK4JniEh3ZBM-U5ux_-ug2D3BFEVFO1JU"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/40 bg-white/20 backdrop-blur-md"></div>
+</div>
+<!-- Image Card 5 -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="atmospheric shot of a grand ballroom with crystal chandeliers and warm amber glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv5zjdrwfnqgMogiAlkLGlzfqfYlmOxVkLFSMP8T5eI2e3uOiZQXyKzLtQNFyuwKhl60mGP90GQN1IwHhJ1A4vdqXwGiTKTwHalRT-hN45mNOh4fmnpveWu6WJ6lI8VOv5dfEWK9nGznn2IcXDrJPj4D1JGuIVuvWMXif7BygMiZfvBQiFm1ad_733_94ydXUDeKLb_yizrft6i6yEHrAOmld1bvG_TaKMO9nsWe5pwjiAAn0OWPxeuF6WKIbuFjY-nNswNKL1AFkF"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/40 bg-white/20 backdrop-blur-md"></div>
+</div>
+<!-- Image Card 6 (Offset) -->
+<div class="relative group cursor-pointer aspect-square rounded-xl overflow-hidden bg-surface-container lg:mt-8">
+<img class="w-full h-full object-cover" data-alt="detail shot of a delicate bridal bouquet with silk ribbons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChwjf8P-3-qiAHtak6X-UMBZZnZ3MeIiotIkFrSFd3LwQRH3pITOSHrMQKV67ggm6owbTwmRPvv7PD1bJh3YSvqUWwh_uYYbthoSkjTDD5FSjdGNoufX4Hi64b0WeN9HodXbsmVOeOJeWr5mdVLDLR92e51wh9LlVvSdVaGJjKRUrIVGVxf8avxW5nsueiBLetC9Yth0t0QPFKeCv8rHo8tg5A-bTMPYc8KzDIUf0r_FpLuwPKTa_3o2wzuhSw_8X2cfsDqD7XWw6i"/>
+<div class="absolute top-4 right-4 w-6 h-6 rounded-full border-2 border-white/40 bg-white/20 backdrop-blur-md"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Drawer (Bottom) -->
+<div class="fixed bottom-32 left-1/2 -translate-x-1/2 w-[90%] max-w-2xl z-40">
+<div class="bg-surface-container-lowest/80 backdrop-blur-2xl rounded-2xl p-6 shadow-[0px_20px_60px_rgba(115,92,0,0.1)] border border-outline-variant/30 flex items-center justify-between">
+<div>
+<p class="font-label text-[10px] tracking-widest text-secondary uppercase mb-1">Queue ready</p>
+<p class="font-headline italic text-lg text-on-surface">2 Assets Selected</p>
+</div>
+<button class="gold-gradient text-white px-10 py-4 rounded-full font-label text-sm tracking-widest shadow-lg shadow-primary/20 active:scale-95 transition-all">
+                IMPORT TO GALLERY
+            </button>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-24 pb-safe px-8 bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-xl border-t border-[#d0c5af]/10 shadow-[0px_-15px_35px_rgba(115,92,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">photo_library</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem]">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">cloud_upload</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem]">Upload</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome_motion</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem]">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem]">Settings</span>
+</a>
+</nav>
+</body></html>

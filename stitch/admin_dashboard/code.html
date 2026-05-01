@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "outline-variant": "#d0c5af",
+              "on-primary-container": "#554300",
+              "on-secondary-fixed": "#231b00",
+              "secondary": "#735c03",
+              "surface-dim": "#dcd9d9",
+              "surface-container-highest": "#e4e2e1",
+              "surface-container-high": "#eae7e7",
+              "secondary-fixed-dim": "#e3c467",
+              "outline": "#7f7663",
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#f0eded",
+              "primary-container": "#d4af37",
+              "primary-fixed": "#ffe088",
+              "on-tertiary-container": "#474541",
+              "inverse-primary": "#e9c349",
+              "secondary-container": "#fddd7d",
+              "background": "#fcf9f8",
+              "tertiary-fixed": "#e7e2dc",
+              "surface-tint": "#735c00",
+              "secondary-fixed": "#ffe086",
+              "on-primary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "tertiary": "#615e59",
+              "tertiary-container": "#b7b2ad",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "on-secondary-container": "#776008",
+              "surface-container-low": "#f6f3f2",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fcf9f8",
+              "surface": "#fcf9f8",
+              "on-surface": "#1b1c1c",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "primary": "#735c00",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-surface-variant": "#4d4635",
+              "on-secondary-fixed-variant": "#574500",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#303030",
+              "on-background": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .vellum-overlay {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface antialiased min-h-screen pb-24 md:pb-0">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 border-b border-[#d0c5af]/20 bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(115,92,0,0.06)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#735c00] cursor-pointer" data-icon="menu">menu</span>
+<h1 class="font-['Noto_Serif'] font-bold tracking-widest text-[#735c00] dark:text-[#d4af37]">DREAMY CAPTURES</h1>
+</div>
+<div class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-light tracking-[0.2em] uppercase text-sm">
+<a class="text-[#735c00] dark:text-[#d4af37] border-b border-[#735c00] transition-colors duration-300" href="#">Dashboard</a>
+<a class="text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 hover:text-[#d4af37] transition-colors duration-300" href="#">Galleries</a>
+<a class="text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 hover:text-[#d4af37] transition-colors duration-300" href="#">Analytics</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/20">
+<span class="material-symbols-outlined text-sm text-[#735c00]" data-icon="cloud_done">cloud_done</span>
+<span class="text-[10px] font-semibold uppercase tracking-wider text-secondary">Google Drive Connected</span>
+</div>
+<span class="material-symbols-outlined text-[#735c00]" data-icon="account_circle">account_circle</span>
+</div>
+</header>
+<main class="pt-24 px-6 md:px-12 max-w-7xl mx-auto mb-12">
+<!-- Dashboard Header & Search -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<h2 class="font-headline text-4xl lg:text-5xl text-on-surface font-light">Project Dashboard</h2>
+<p class="text-secondary mt-2 font-light tracking-wide italic">Curating moments into timeless legacies.</p>
+</div>
+<div class="relative w-full md:w-96">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3.5 bg-surface-container-low border-b border-outline-variant/40 focus:border-primary focus:ring-0 rounded-t-xl transition-all font-body text-sm tracking-wide outline-none" placeholder="Search client projects..." type="text"/>
+</div>
+</section>
+<!-- Project Grid (Asymmetric Editorial Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project Card 1: Completed -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_20px_40px_rgba(115,92,0,0.04)] border border-outline-variant/15 transition-transform duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="romantic couple walking through sunlit lavender field with warm golden glow and soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmLzcA4E4iRJl06DafEsDa2Uj9RSEMUMEbiS3ihQtjHon_O6GSNPy-A64sWm5qh6RQUSgK1NX77axHW_jrn0QTDEMMbvK62rcZQe_2KuDtFTnl6JdOdm317I2kMeO4rMdw48NuACH4VUFxciwrpCVkQ-pi2EHULcImR-98TH-6Kw88mm2jq9KuYJiWjULA5XzCevlTy_0c06c9-whIUJlR7Z0aiygAwHFzIdBP9wc_iZ90tmLOAzFVSwF5JIJxJbB9Nq-y6xOQixeY"/>
+<div class="vellum-overlay absolute bottom-4 right-4 px-4 py-2 rounded-lg border border-outline-variant/10">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary">Completed</span>
+</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl text-on-surface">Aria &amp; Ethan's Wedding</h3>
+<div class="bg-gradient-to-br from-primary to-primary-container p-2 rounded-full shadow-lg cursor-pointer transform active:scale-95 transition-all">
+<span class="material-symbols-outlined text-white text-xl" data-icon="download">download</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-sm text-on-surface-variant mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="calendar_today">calendar_today</span>
+<span>Oct 24, 2023</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="photo_library">photo_library</span>
+<span>842 Assets</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex justify-between text-[10px] font-bold tracking-widest uppercase mb-2 text-secondary">
+<span>Selection Status</span>
+<span>100%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Project Card 2: In Progress -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_20px_40px_rgba(115,92,0,0.04)] border border-outline-variant/15 transition-transform duration-500 hover:-translate-y-2 md:mt-12">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="elegant ballroom setting for a gala event with crystal chandeliers and warm amber ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlAme2LsXmNSINxU91mrd9_KIDzcKMxrNsSa3GX9thYFVHShFxMBYi91ofahJxD72inyUUp_2s1nYjZ0Vb29eqhmKjMrqvi31PsJBkGJhpbVb62h_oXhiVyH1JkZ_BT6isrg3gm5bsfnvoNbJ9KkT1rAUJfAQRb6pC5mXaUjTcIFxchQldB5x0JH0Ct6ksysZAIXEvqtJskVgJlbINGjv7dcB2SklQZKPbKlC7pyfXzYiCBk3PgYeZ41oEi2WiZ-FHDWccxuSy9xJ0"/>
+<div class="vellum-overlay absolute bottom-4 right-4 px-4 py-2 rounded-lg border border-outline-variant/10">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-secondary">In Curation</span>
+</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-headline text-2xl text-on-surface mb-4">The Thompson Gala</h3>
+<div class="flex items-center gap-4 text-sm text-on-surface-variant mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="calendar_today">calendar_today</span>
+<span>Nov 12, 2023</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="photo_camera">photo_camera</span>
+<span>Under Review</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex justify-between text-[10px] font-bold tracking-widest uppercase mb-2 text-secondary">
+<span>Selection Status</span>
+<span>85%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Project Card 3: Recent -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_20px_40px_rgba(115,92,0,0.04)] border border-outline-variant/15 transition-transform duration-500 hover:-translate-y-2 lg:mt-6">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="moody editorial portrait of a couple in vintage clothing standing in a grand stone hallway with dramatic light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALGZEDkS05POE7NYHVMIGhQHdgiVitDpgRS2zLN4jkPyJekaSWeg1VjthbYU7iNEt6PJPDc21vIptqCL4QQONnHlTCT6qQ9-aR9Kz5BVQfVvX49M1tQpeZpMjaJ5bt0zPq7JCg0XpGPfLxJ46aimvF4nHrn4tsuWSVJhQmRA830JxsXYQIyUOXqdmSml3K9LXcIeGtkI0fpm8VnWClKFGy2rt_sfiKqwfpcwQXW5XFFWnEU7NsuKKieUa0u4wq-tBs2ywQPpQp7B-X"/>
+<div class="vellum-overlay absolute bottom-4 right-4 px-4 py-2 rounded-lg border border-outline-variant/10">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-on-surface-variant">Uploading</span>
+</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-headline text-2xl text-on-surface mb-4">The Laurent Engagement</h3>
+<div class="flex items-center gap-4 text-sm text-on-surface-variant mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="calendar_today">calendar_today</span>
+<span>Dec 02, 2023</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex justify-between text-[10px] font-bold tracking-widest uppercase mb-2 text-secondary">
+<span>Selection Status</span>
+<span>12%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[12%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Project Card 4: Placeholder/New -->
+<div class="group flex flex-col items-center justify-center p-8 bg-surface-container-low border-2 border-dashed border-outline-variant/40 rounded-xl h-[450px] transition-all hover:bg-surface-container hover:border-primary/40 cursor-pointer">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center shadow-sm mb-4 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="add">add</span>
+</div>
+<span class="font-headline text-xl text-on-surface-variant">Create New Project</span>
+<span class="text-xs uppercase tracking-[0.2em] text-outline mt-2 font-bold">Initialize Client Gallery</span>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-50 w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary-container text-white shadow-[0px_20px_40px_rgba(115,92,0,0.3)] flex items-center justify-center transition-transform hover:scale-110 active:scale-90">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-2xl rounded-t-[2rem] border-t border-[#d0c5af]/20 shadow-[0px_-10px_30px_rgba(115,92,0,0.04)] z-50">
+<div class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Selection</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Favorites</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40 hover:text-[#735c00] transition-all">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Profile</span>
+</div>
+</nav>
+</body></html>

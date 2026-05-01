@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "869842898290",
+    "project_id": "dc-app-d719c",
+    "storage_bucket": "dc-app-d719c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869842898290:android:557f066d098c5262e7e1eb",
+        "android_client_info": {
+          "package_name": "com.dreamy.captures.v2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "869842898290-lulsfevr6fug97joa10p9f7ogfi31qbb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dreamy.captures.v2",
+            "certificate_hash": "c1ff29f14f2831e1b3912ccbc4ff70f65b6d417b"
+          }
+        },
+        {
+          "client_id": "869842898290-04u0dnblhibplqmpa2pe0097kk0jh65d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4n6L8SMrK7KzJVnvkV3bA7pyyOfeSZ-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "869842898290-04u0dnblhibplqmpa2pe0097kk0jh65d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

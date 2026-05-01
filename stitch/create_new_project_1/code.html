@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,600;1,300&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f6f3f2",
+              "surface-container-lowest": "#ffffff",
+              "surface": "#fcf9f8",
+              "error": "#ba1a1a",
+              "surface-container": "#f0eded",
+              "surface-variant": "#e4e2e1",
+              "primary-fixed": "#ffe088",
+              "surface-dim": "#dcd9d9",
+              "primary": "#735c00",
+              "inverse-surface": "#303030",
+              "on-surface": "#1b1c1c",
+              "secondary": "#735c03",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-tertiary-container": "#474541",
+              "on-tertiary": "#ffffff",
+              "inverse-primary": "#e9c349",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#b7b2ad",
+              "outline-variant": "#d0c5af",
+              "outline": "#7f7663",
+              "primary-container": "#d4af37",
+              "on-primary-fixed-variant": "#574500",
+              "tertiary-fixed": "#e7e2dc",
+              "secondary-fixed-dim": "#e3c467",
+              "on-secondary-container": "#776008",
+              "on-surface-variant": "#4d4635",
+              "secondary-container": "#fddd7d",
+              "inverse-on-surface": "#f3f0f0",
+              "tertiary": "#615e59",
+              "surface-bright": "#fcf9f8",
+              "surface-container-highest": "#e4e2e1",
+              "on-secondary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed": "#231b00",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "on-background": "#1b1c1c",
+              "background": "#fcf9f8",
+              "surface-container-high": "#eae7e7",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#554300",
+              "secondary-fixed": "#ffe086",
+              "surface-tint": "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-tertiary-fixed": "#1d1b18"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(208, 197, 175, 0.15);
+        }
+        .ambient-glow {
+            box-shadow: 0px 20px 40px rgba(115, 92, 0, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-6 h-20 bg-[#fcf9f8]/70 backdrop-blur-md border-b border-[#d0c5af]/15 shadow-[0px_10px_30px_rgba(115,92,0,0.04)]">
+<div class="flex items-center justify-between w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline font-light tracking-wide text-primary text-xl">Initialize Project</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label text-[10px] uppercase tracking-[0.1rem] text-secondary/60">Luminous Admin</span>
+<div class="w-10 h-10 rounded-full border border-outline-variant/30 overflow-hidden">
+<img alt="Admin Profile" data-alt="professional headshot of a woman in a cream silk blouse against a soft ivory background with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjsz0X8-gQhTg1a9KvRi43kjR_I1MnZgdzrKS03-d67USy5EejrZLKuRsBV2LzipXKfYrLwUJ6bL6rz56SiF22clepJOPDQoLfKMuSicaZzyTVQs57-u8AHVIRl2qtYKoKiKRyoY0_iPdKHd_HoJSQ_-x7afb-fQlO9yIWOSzfsgqm6wLJLTMgYSu2NGtR4CAQUbzrEyftavIeflGz6mpYFqKjTJd9XOalz0HPsxBvL5GHLUtIUU8adQ577qi2zvOgNoVZPO2jcNj9"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-24 px-6 min-h-screen max-w-3xl mx-auto">
+<!-- Progress Stepper -->
+<nav class="mb-16">
+<div class="flex items-center justify-between relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-3 z-10">
+<div class="w-10 h-10 rounded-full bg-gold-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-sm">edit</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.15rem] text-primary font-bold">1. Details</span>
+</div>
+<!-- Connector -->
+<div class="absolute top-5 left-0 w-full h-[1px] bg-outline-variant/20 -z-0"></div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-3 z-10">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center ghost-border">
+<span class="material-symbols-outlined text-secondary/40 text-sm">cloud_upload</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.15rem] text-secondary/40">2. Upload</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-3 z-10">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center ghost-border">
+<span class="material-symbols-outlined text-secondary/40 text-sm">share</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.15rem] text-secondary/40">3. Share</span>
+</div>
+</div>
+</nav>
+<!-- Form Card -->
+<section class="bg-surface-container-lowest rounded-[2rem] p-10 ambient-glow ghost-border relative overflow-hidden">
+<!-- Decorative Accent -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 rounded-bl-full -mr-16 -mt-16 blur-2xl"></div>
+<header class="mb-12">
+<h2 class="font-headline text-3xl font-light text-on-surface mb-2">Project Essentials</h2>
+<p class="font-body text-secondary/60 text-sm tracking-wide">Enter the details to begin curating the digital archive.</p>
+</header>
+<form class="space-y-10">
+<!-- Grid for inputs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<!-- Client Name -->
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-[0.1rem] text-secondary mb-2">Client Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-3 focus:ring-0 focus:border-primary transition-all duration-300 placeholder:text-secondary/20 placeholder:italic font-headline text-lg text-on-surface" placeholder="e.g., Aria &amp; Ethan" type="text"/>
+</div>
+<!-- Event Type -->
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-[0.1rem] text-secondary mb-2">Event Type</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-3 focus:ring-0 focus:border-primary transition-all duration-300 font-body text-on-surface appearance-none">
+<option>Wedding Ceremony</option>
+<option>Engagement Session</option>
+<option>Gala Dinner</option>
+<option>Editorial Shoot</option>
+<option>Private Event</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 bottom-3 text-secondary/40 pointer-events-none">expand_more</span>
+</div>
+<!-- Event Date -->
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-[0.1rem] text-secondary mb-2">Event Date</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-3 focus:ring-0 focus:border-primary transition-all duration-300 font-body text-on-surface" type="date"/>
+</div>
+<!-- Album Title -->
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-[0.1rem] text-secondary mb-2">Album Title</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-3 focus:ring-0 focus:border-primary transition-all duration-300 placeholder:text-secondary/20 placeholder:italic font-headline text-lg text-on-surface" placeholder="The Solstice Vows" type="text"/>
+</div>
+</div>
+<!-- Access Code Section -->
+<div class="pt-8 mt-4 border-t border-outline-variant/10">
+<div class="flex items-center justify-between p-6 bg-surface-container rounded-2xl ghost-border">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center ghost-border shadow-sm">
+<span class="material-symbols-outlined text-primary">key</span>
+</div>
+<div>
+<h4 class="font-body font-semibold text-sm text-on-surface">Generate Access Code</h4>
+<p class="text-xs text-secondary/60">Clients use this to unlock their gallery.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="bg-surface-container-lowest px-4 py-2 rounded-lg border border-primary/20">
+<span class="font-label text-xs tracking-widest text-primary font-bold">DC-2024-ARIA</span>
+</div>
+<button class="w-12 h-6 bg-primary/20 rounded-full relative transition-all duration-300" type="button">
+<span class="absolute right-1 top-1 w-4 h-4 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-8 flex flex-col items-center">
+<button class="w-full md:w-auto px-12 py-5 bg-gold-gradient text-white rounded-full font-label text-xs uppercase tracking-[0.2rem] font-bold shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-3" type="submit">
+                        Create &amp; Continue to Upload
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<p class="mt-6 font-label text-[9px] uppercase tracking-[0.1rem] text-secondary/40 italic">Drafts are saved automatically as you type</p>
+</div>
+</form>
+</section>
+<!-- Aesthetic Context Note -->
+<aside class="mt-20 grid grid-cols-2 gap-8 items-center opacity-60">
+<div class="h-40 rounded-[2rem] overflow-hidden ghost-border">
+<img alt="Wedding detail" class="w-full h-full object-cover" data-alt="close up of delicate lace wedding dress fabric and gold bridal jewelry on a silk surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3F3jMEHhk-Qooyl56_cYZnIXccQrdXfsHq76hfggxDGsUeAOopcEavV3qI1rA1Jsp_wEf-UJoUSFD2tRi11wbTc5Ndv7Vm2IkoGvYRC_uLpOL_MPUpFPrwCJHAoqR7WNChPL5zPf4u961awPyDqohrLpchziKrdhA0B9dlOwTKNbZhQ-fhd1LAzfRiHt_-KIphR3atV2ZbdTdWgeXUJY60XkItxdhR1qDNTerreoabK8Q7ArWsX6zMpW-vlcToZysg9c1-KVfGnr"/>
+</div>
+<div class="space-y-4">
+<p class="font-headline italic text-primary text-lg">"Capturing the ethereal essence of your most precious stories."</p>
+<div class="h-[1px] w-12 bg-primary-container"></div>
+</div>
+</aside>
+</main>
+<!-- Navigation Suppressed for Focused Task -->
+<!-- BottomNavBar is NOT rendered because this is a task-focused sub-page -->
+</body></html>

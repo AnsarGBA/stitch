@@ -1,0 +1,11 @@
+{
+  "appId": "com.dreamy.captures.v2",
+  "appName": "Dreamy Captures",
+  "webDir": "dist",
+  "plugins": {
+    "GoogleSignIn": {
+      "clientId": "869842898290-04u0dnblhibplqmpa2pe0097kk0jh65d.apps.googleusercontent.com",
+      "scopes": ["email", "profile", "https://www.googleapis.com/auth/drive.readonly"]
+    }
+  }
+}

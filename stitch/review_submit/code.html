@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "outline-variant": "#d0c5af",
+              "on-primary-container": "#554300",
+              "on-secondary-fixed": "#231b00",
+              "secondary": "#735c03",
+              "surface-dim": "#dcd9d9",
+              "surface-container-highest": "#e4e2e1",
+              "surface-container-high": "#eae7e7",
+              "secondary-fixed-dim": "#e3c467",
+              "outline": "#7f7663",
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#f0eded",
+              "primary-container": "#d4af37",
+              "primary-fixed": "#ffe088",
+              "on-tertiary-container": "#474541",
+              "inverse-primary": "#e9c349",
+              "secondary-container": "#fddd7d",
+              "background": "#fcf9f8",
+              "tertiary-fixed": "#e7e2dc",
+              "surface-tint": "#735c00",
+              "secondary-fixed": "#ffe086",
+              "on-primary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "tertiary": "#615e59",
+              "tertiary-container": "#b7b2ad",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "on-secondary-container": "#776008",
+              "surface-container-low": "#f6f3f2",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fcf9f8",
+              "surface": "#fcf9f8",
+              "on-surface": "#1b1c1c",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "primary": "#735c00",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-surface-variant": "#4d4635",
+              "on-secondary-fixed-variant": "#574500",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#303030",
+              "on-background": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(208, 197, 175, 0.2);
+        }
+        .gold-shimmer {
+            background: linear-gradient(135deg, #735c00 0%, #d4af37 50%, #735c00 100%);
+            background-size: 200% auto;
+        }
+        .vellum-overlay {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(208, 197, 175, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 border-b border-[#d0c5af]/20 bg-[#fcf9f8]/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(115,92,0,0.06)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#735c00] cursor-pointer">menu</span>
+</div>
+<h1 class="text-[#735c00] font-headline font-bold tracking-widest uppercase text-sm">DREAMY CAPTURES</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#735c00] cursor-pointer">account_circle</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Hero Section -->
+<section class="text-center mb-16 space-y-4">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary">Submission Phase</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface font-light leading-tight">You've selected 250 stunning memories!</h2>
+<div class="h-px w-24 bg-primary-container mx-auto my-6 opacity-40"></div>
+<p class="font-headline italic text-xl text-on-surface-variant">Aria &amp; Ethan, your dream album is almost ready.</p>
+</section>
+<!-- Summary Glass Panel -->
+<div class="glass-panel rounded-[2rem] p-8 md:p-12 mb-20 relative overflow-hidden">
+<!-- Decorative Gold Accent -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<!-- Image Preview Grid -->
+<div class="space-y-6">
+<div class="flex justify-between items-end">
+<h3 class="font-label font-semibold text-sm uppercase tracking-widest text-secondary">Gallery Preview</h3>
+<span class="font-label text-xs text-outline italic">250 of 800 selected</span>
+</div>
+<div class="grid grid-cols-3 gap-3 max-h-[400px] overflow-y-auto pr-2 custom-scrollbar">
+<!-- Image Cards -->
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up of a bride's delicate lace veil caught in a soft breeze during golden hour lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjDebwRYQ_SvY4KNXNN7Y4msttshvExdIIZHbYC0GVoxQM_gqBE4Rr8_P1upgNCnW9-KGcCTiR66fcwCwfsTBXL_xxxoQtAF3MW8T9t9wZTxMigrPIY2wSm5VhfMtzVO6HyoZhsDBI0tUYIfNpkn5p1FA46ynqLu5rl1g6u3Hu1CPAydNTjl9M3t4ugbR6CvkF_O2vn1wTCimnRHvFgC3eHGInQ-Zxksa3Kn8sAsZPFHLqlG2swqGYCzVj71MsjqWFqc1As4yiZNM9"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm mt-4">
+<img class="w-full h-full object-cover" data-alt="Artistic shot of wedding rings resting on a weathered vintage book with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6Zvj4KlijkKtyHFPrqkDTc-blXmJMx-qwsIMzJRRptvuiXODe3KxMlIzoSnt34fK6QrWc0Vu8rlYu4hfKOnRw27xp6_piEgQ_M47N97fK2B0pQUmrno-Vcj7LIppUBzAIiaP1BrdV8hx0bP1CVHPkkniKS_RarqO4PwWttWSMs_zvPVZLrw_gCJsxMfrTddL8QgUWkdBBQrFP7PHAd7SBenEC1Zv4Z-wvEkPvCs67azi1GZT_4HV_Q7ysEhTdjOxvbSwemsg5dH_U"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Wide shot of a minimalist wedding reception table set with white linen and gold cutlery in a bright loft" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVhqwe7rWTzjalyUfpIzuOrwXbTYXrYet6h7lcQ_fS5Vg0GrfwjUbinS920zaVSJRrgm14t1NJ68RVZr_4IoElnY-j_B0xkPC2i0nucwcW6mTfyoJBWBQTCT-Jxc8EjhKK5pD_86P4JBToGKHpib3_FuB3OR8m70LL6bm94Jh1n16iAnxPAoc-hPyOhXoVd6QCV1KodQegCMgFTuijFToBku3ONY1kl3MVRDqBYDBvjIwXFNmNNGBalBcg92aK9RC6tcdG4rzMFoZo"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Couple holding hands while walking through a field of dried tall grass during late afternoon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJeY61cNmCwglTVnzQpteL0xJ7mLv3i1hVF9_XPFao-BbZQ_FtSwJUbR0XhhotX1GjJ2qDP2BXUBgL3kp5u1_7SjmbKbdpIywIPUROpl71DQpJfa5IQdLT0jMHTbqRWfdwaU6Dc2HPTwoFeUEZWEwipiYwBseEsYiXwMTPhwL7UqW8pOM4pgSiOPiduPeal-6d6A0-Vg3qslu9xteCMAesjLehVJWR7eiIQo-RbcSohGEr0_9MWfl7A5M1XTJeY7UFX5ybSQLJJTxD"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm mt-4">
+<img class="w-full h-full object-cover" data-alt="Candid laughter between a bride and groom during their first dance under warm string lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIG0ueBIFxd9OgubT7miiiJF-DK7empmqt7cNHtf4C-SiEoQB48HqzQt-d4iWJlrNzrCh_pYZjKCXHSntGAStCuP2N8ePvNwLRFVYe1B7l0oUGv1AFWjEx2PKFKyf7OPG7rzmEq9J4QbUOReNZWzz6lIQWZSbwQQ2Dly22K4-6MFUOJbGD_Zg3TSgZ62wK6QbAW7l1Oy9ImWbPAPveKLbRUEKe2E3vr7HcxXa3dHMvnZqXl0HXHn4aFjaNeyRIDT1jkDgYoMP_0Hy4"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Detail of a bridal bouquet with white peonies and olive branches against an ivory silk background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKQNeMtWjPeEuEj6COUfCgNgXTLBdkpxGdct0AUrl3jogeCAzTIQGUS2RTHWkEV9wBy1koctglzq6KZwr7-LdDc94x_BorZ4w-5J1fnaymBqbIrfdDSrQ5E3-GWqjXB9tW6dosUsFjCADk_ACkasVLbkF68dc2POxiJAj1s0TRkXRUZ0CBOFA64qssRCjpW3jWXx7ZQIPZGYVSbwaRZcGnxX1i8tsA3eTWFP8YnyycRNAgmGpn8fMahIFWwPvtI78uRMuKyfYXASEm"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A cinematic black and white portrait of a groom adjusting his cufflinks in front of a tall window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHCdrD9_Rjv5g5XBgTnChhqfvU2N7MBtCcNhyvQ0VbF3SiIFYFDK7-FZ3r7ClLorT18b5yeJfD9s9XCeydlHV4ycw5uLix0ivrKuNxyozcYZj7p5VjhLD2uqPuytq8WVgdqOuvQ-5tWaWEBxoVSRhmQOqivncqkGZW5XfuGf3NFu6n93PHt9AjcbXXoaz5svbCeBCwvlgpK6anovM6qLuTxTzsP7tmgJ5xGEc8-OGTwYkKvlxx4GJU4g6o15TpNkba2YTtA5cA-PQk"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm mt-4">
+<img class="w-full h-full object-cover" data-alt="Aerial view of guests throwing white rose petals over a newly married couple outside a stone chapel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr7RAMZz_1_CivByvbHNiwGPF9GKjOquYQ17O607DhzkUr9iTNlTyqKgmtTlSvURTsmESt59CguPZF1LLDHdcok1XKjii9cujphy_l67voTaqbry8fkS9jHICYvzzVPIA_1BA48049qNiIn2jhYjvLKJ54ST4k8ZKXNzh5sOzETR1MH7AtHLBcQUKD4hygtvowj1iOaRdzH_bU07xwBk-Oy_2oR3cNL4SG-QEZ8vxf2HtznXctVLjSA7AzUd_NRFUKT4GkQGE8GrOH"/>
+</div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Blurry soft focus of champagne glasses being clinked at a luxurious dinner party with warm bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC13RSBt5s5ffh4xGTpj_VyMUneD-uKAwPCU4TVEBmEktXjrYowxHApjEvVNkM7krVSDn31Y3mLP4XhGzZf727Nhw-7NbpcjAdIL8Cx-fq28J4__m7Zwha5NXvGdzBgZzJiobGa826V1olsvP6DKBtgN8cVRr4AXQMnCjtr4E6fCMHgTFae9z3BchD_EPKQLXOJXFm48naXUwz3SVFmVLaiO0ryZNcQyWVoRCYJMaD321F3ocLr4ggqYJxxiCDOEPuppwzMTF-2ccIE"/>
+</div>
+</div>
+</div>
+<!-- Action Panel -->
+<div class="flex flex-col space-y-8">
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label font-bold tracking-widest text-sm uppercase">Curation Complete</span>
+</div>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                            Every selected image captures a heartbeat of your celebration. By finalizing, your curator will begin the bespoke retouching and layout process for your signature heirloom album.
+                        </p>
+</div>
+<div class="space-y-4 pt-4">
+<button class="gold-shimmer w-full py-5 rounded-full text-white font-label font-bold tracking-[0.15rem] uppercase shadow-[0px_10px_30px_rgba(115,92,0,0.2)] hover:opacity-90 transition-all duration-300 transform hover:-translate-y-1">
+                            Finalize &amp; Submit Selection
+                        </button>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="flex-1 py-4 border border-[#d0c5af]/40 rounded-full text-secondary font-label font-semibold text-xs uppercase tracking-widest hover:bg-surface-container transition-colors">
+                                Review Selection
+                            </button>
+<button class="flex-1 py-4 border border-[#d0c5af]/40 rounded-full text-secondary font-label font-semibold text-xs uppercase tracking-widest hover:bg-surface-container transition-colors">
+                                Back to Swipe
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quote / Narrative Section -->
+<section class="max-w-2xl mx-auto text-center space-y-8 pb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl opacity-50">auto_stories</span>
+<blockquote class="font-headline italic text-2xl text-on-surface/80 leading-relaxed">
+                "Photography is the only way to pause a moment, to look back and see the magic we didn't realize was happening."
+            </blockquote>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-[#fcf9f8]/80 backdrop-blur-2xl z-50 rounded-t-[2rem] border-t border-[#d0c5af]/20 shadow-[0px_-10px_30px_rgba(115,92,0,0.04)]">
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 cursor-pointer">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#735c00] scale-110 cursor-pointer">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Selection</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 cursor-pointer">
+<span class="material-symbols-outlined mb-1">favorite</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Favorites</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 cursor-pointer">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold uppercase tracking-[0.1rem]">Profile</span>
+</div>
+</nav>
+</body></html>

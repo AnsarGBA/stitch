@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#d4af37",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "surface": "#fcf9f8",
+              "on-secondary-fixed": "#231b00",
+              "on-background": "#1b1c1c",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#b7b2ad",
+              "on-primary-container": "#554300",
+              "tertiary": "#615e59",
+              "primary": "#735c00",
+              "on-secondary-container": "#776008",
+              "inverse-surface": "#303030",
+              "primary-fixed": "#ffe088",
+              "surface-container": "#f0eded",
+              "tertiary-fixed": "#e7e2dc",
+              "secondary-fixed": "#ffe086",
+              "outline": "#7f7663",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e4e2e1",
+              "surface-container-low": "#f6f3f2",
+              "primary-fixed-dim": "#e9c349",
+              "on-tertiary-container": "#474541",
+              "secondary": "#735c03",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-secondary": "#ffffff",
+              "surface-tint": "#735c00",
+              "on-surface-variant": "#4d4635",
+              "surface-variant": "#e4e2e1",
+              "background": "#fcf9f8",
+              "outline-variant": "#d0c5af",
+              "on-surface": "#1b1c1c",
+              "on-tertiary-fixed-variant": "#494642",
+              "inverse-on-surface": "#f3f0f0",
+              "on-error": "#ffffff",
+              "error": "#ba1a1a",
+              "on-primary-fixed": "#241a00",
+              "inverse-primary": "#e9c349",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#574500",
+              "on-primary-fixed-variant": "#574500",
+              "surface-dim": "#dcd9d9",
+              "secondary-container": "#fddd7d",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#eae7e7",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "secondary-fixed-dim": "#e3c467"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-panel {
+        background: rgba(252, 249, 248, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(208, 197, 175, 0.15);
+      }
+      .gold-gradient {
+        background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+      }
+      .text-shadow-subtle {
+        text-shadow: 0 2px 4px rgba(115, 92, 0, 0.1);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-xl border-b border-[#d0c5af]/20 shadow-[0px_20px_40px_rgba(115,92,0,0.06)] flex items-center justify-between px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-[#735c00] dark:text-[#d4af37]">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Noto_Serif'] font-semibold tracking-tight text-[#1b1c1c] dark:text-[#fcf9f8]">Profile</h1>
+</div>
+<div class="font-['Noto_Serif'] text-xl font-bold text-[#735c00] dark:text-[#d4af37]">Dreamy Captures</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-10">
+<!-- Profile Hero Section -->
+<section class="relative flex flex-col items-center text-center">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full p-1 bg-gradient-to-br from-primary to-primary-container shadow-xl">
+<img alt="Ethereal Archivist Portrait" class="w-full h-full object-cover rounded-full border-4 border-surface" data-alt="Professional portrait of a sophisticated man with a kind gaze, soft natural lighting, elegant photography studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmQyEc3IyfMAhnQoIRjyDggKL7Ur9Nb2o9_x2gw06ls2-3Y9B1CsizLV4HSVCdnjuL2T2HTLSxKu02KhB5iLm2V8_JI2LNXXOK-k9r5hlmSPar1JfzMHB0nrXz10JTvNZd3Nvhc2TV6twtDqKLplSLQM3MfEEDta8PG4a7e1VSqZdlA88UGIJ_YkwKTbpvi1lC2m5ExD1m6FgKMFipsw11MBecmv5QVRxo2_oLV5KXYF2rco8ly4k0ebGx5gwaAqbfjqv54SHRc25_"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 gold-gradient text-on-primary text-[10px] font-bold tracking-[0.15rem] uppercase px-4 py-1.5 rounded-full shadow-lg whitespace-nowrap border border-white/20">
+                    Premium Member
+                </div>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline text-3xl font-bold text-on-surface tracking-tight">Ethereal Archivist</h2>
+<p class="font-label text-sm text-secondary font-medium tracking-widest uppercase opacity-80">Lead Curator</p>
+</div>
+</section>
+<!-- Profile Menu Grid/List -->
+<section class="space-y-4">
+<h3 class="font-label text-[10px] uppercase tracking-[0.2rem] text-outline px-2 mb-6">Account Master Settings</h3>
+<div class="space-y-3">
+<!-- Studio Information -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-[0px_10px_30px_rgba(115,92,0,0.03)] hover:border-primary-container/40 transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container text-primary group-hover:gold-gradient group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-lg">Studio Information</p>
+<p class="text-xs text-tertiary font-body">Manage branding and contact details</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Subscription Plan -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-[0px_10px_30px_rgba(115,92,0,0.03)] hover:border-primary-container/40 transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container text-primary group-hover:gold-gradient group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-lg">Subscription Plan</p>
+<p class="text-xs text-tertiary font-body">Archival Pro • Next billing Jan 12</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Archival Settings -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-[0px_10px_30px_rgba(115,92,0,0.03)] hover:border-primary-container/40 transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container text-primary group-hover:gold-gradient group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="cloud_done">cloud_done</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-lg">Archival Settings</p>
+<p class="text-xs text-tertiary font-body">Sync preferences and cloud storage</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Security & Access -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-[0px_10px_30px_rgba(115,92,0,0.03)] hover:border-primary-container/40 transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container text-primary group-hover:gold-gradient group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="key">key</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-lg">Security &amp; Access</p>
+<p class="text-xs text-tertiary font-body">Biometric lock and device sessions</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Help & Support -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-[0px_10px_30px_rgba(115,92,0,0.03)] hover:border-primary-container/40 transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container text-primary group-hover:gold-gradient group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-lg">Help &amp; Support</p>
+<p class="text-xs text-tertiary font-body">User guides and concierge help</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Logout Section -->
+<section class="pt-8 flex flex-col items-center">
+<button class="px-10 py-4 font-label text-[11px] uppercase tracking-[0.25rem] font-bold text-outline hover:text-error transition-colors active:scale-95 duration-200">
+                Log Out
+            </button>
+<p class="text-[10px] text-outline-variant/60 font-body mt-4">Dreamy Captures App Version 2.4.0 (Gold)</p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-2xl z-50 rounded-t-[1.5rem] tonal-shift bg-[#f6f3f2] dark:bg-[#2a2a2a] shadow-[0px_-10px_30px_rgba(115,92,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/50 dark:text-[#fcf9f8]/50 px-4 py-2 hover:text-[#735c00] dark:hover:text-[#d4af37] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/50 dark:text-[#fcf9f8]/50 px-4 py-2 hover:text-[#735c00] dark:hover:text-[#d4af37] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Sessions</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/50 dark:text-[#fcf9f8]/50 px-4 py-2 hover:text-[#735c00] dark:hover:text-[#d4af37] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] bg-gradient-to-br from-[#735c00]/10 to-[#d4af37]/10 rounded-xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

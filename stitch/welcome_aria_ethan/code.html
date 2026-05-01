@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dreamy Captures | Welcome Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#fcf9f8",
+              "on-primary-fixed-variant": "#574500",
+              "surface-dim": "#dcd9d9",
+              "secondary-container": "#fddd7d",
+              "on-secondary-fixed-variant": "#574500",
+              "outline": "#7f7663",
+              "on-surface": "#1b1c1c",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#231b00",
+              "primary-fixed": "#ffe088",
+              "on-tertiary-fixed-variant": "#494642",
+              "tertiary-container": "#b7b2ad",
+              "on-primary-container": "#554300",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#735c00",
+              "secondary": "#735c03",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#776008",
+              "surface-container-low": "#f6f3f2",
+              "surface-container": "#f0eded",
+              "surface-variant": "#e4e2e1",
+              "on-background": "#1b1c1c",
+              "background": "#fcf9f8",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#eae7e7",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#4d4635",
+              "on-error": "#ffffff",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "on-secondary": "#ffffff",
+              "surface-container-highest": "#e4e2e1",
+              "primary-container": "#d4af37",
+              "primary-fixed-dim": "#e9c349",
+              "primary": "#735c00",
+              "inverse-surface": "#303030",
+              "tertiary": "#615e59",
+              "secondary-fixed-dim": "#e3c467",
+              "on-primary-fixed": "#241a00",
+              "inverse-on-surface": "#f3f0f0",
+              "tertiary-fixed": "#e7e2dc",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed": "#ffe086",
+              "surface": "#fcf9f8",
+              "error": "#ba1a1a",
+              "outline-variant": "#d0c5af",
+              "on-tertiary-container": "#474541"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glitter-gradient {
+        background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+        position: relative;
+        overflow: hidden;
+      }
+      .glitter-gradient::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        pointer-events: none;
+      }
+      .vellum-overlay {
+        background: rgba(252, 249, 248, 0.75);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(208, 197, 175, 0.15);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8] dark:bg-stone-900/70 backdrop-blur-xl border-b border-[#d0c5af]/15 shadow-[0px_20px_40px_rgba(115,92,0,0.06)] flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#735c00] cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-200" data-icon="menu">menu</span>
+</div>
+<h1 class="font-['Noto_Serif'] text-xl font-bold tracking-[0.2em] text-[#735c00] dark:text-[#d4af37] cursor-default">DREAMY CAPTURES</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#735c00] cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-200" data-icon="account_circle">account_circle</span>
+</div>
+</header>
+<main class="relative h-screen w-full flex items-center justify-center p-6 md:p-12 lg:p-24 overflow-hidden">
+<!-- Hero Background -->
+<div class="absolute inset-0 z-0">
+<img alt="Wedding couple" class="w-full h-full object-cover" data-alt="a romantic couple in elegant wedding attire sharing an intimate moment in a sun-drenched meadow during the golden hour with soft hazy light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7kKmmtoo-bBgrhl7IJXXt5yeHOifYLs76LbT1VNTHfWsia8g8N6GsJO0VuH6oHfV44UKBhMipSPPNMJ_nvLD-x5yDi8_xUuJOn23ttbd1xgPfpXWuywXvQLvxoIbJlLThrKpV09_OoDoq_NSJcCJc-93uq9hzQJWXhR4R6RaTRgtUqMxh7xHuvTEmd6odL_kiy2P4PojN5NuXrNaqkf4EhI3T9sB9HOHvndm0m9MHLBwX2jbLGddeeuPje37jQ9RFrRk7zk3Qw6-"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<!-- Central Welcome Card (The Vellum Overlay) -->
+<div class="relative z-10 max-w-2xl w-full vellum-overlay rounded-[2.5rem] p-8 md:p-12 lg:p-16 flex flex-col items-center text-center shadow-[0px_40px_80px_rgba(115,92,0,0.12)]">
+<!-- Personalized Greeting -->
+<h2 class="font-headline text-4xl md:text-5xl lg:text-6xl text-on-surface mb-8 tracking-tight">
+                Welcome home,<br/>
+<span class="text-primary italic">Aria &amp; Ethan.</span>
+</h2>
+<!-- Event Details -->
+<div class="flex flex-col md:flex-row items-center gap-4 md:gap-8 mb-10">
+<div class="flex flex-col items-center">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary/60 mb-1">Event</span>
+<p class="font-headline text-lg text-on-surface">The Laurent Engagement</p>
+</div>
+<div class="hidden md:block w-px h-8 bg-outline-variant/30"></div>
+<div class="flex flex-col items-center">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary/60 mb-1">Date</span>
+<p class="font-headline text-lg text-on-surface">December 2nd, 2023</p>
+</div>
+<div class="hidden md:block w-px h-8 bg-outline-variant/30"></div>
+<div class="flex flex-col items-center">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary/60 mb-1">Curation</span>
+<p class="font-headline text-lg text-on-surface">850 Precious Moments</p>
+</div>
+</div>
+<!-- Emotional Instruction -->
+<p class="font-body text-on-surface-variant text-lg leading-relaxed max-w-md mb-12">
+                Every photo tells a story. Take your time to relive each moment and select the ones that will define your heirloom album.
+            </p>
+<!-- Actions -->
+<div class="flex flex-col items-center gap-6 w-full">
+<button class="glitter-gradient w-full md:w-auto px-12 py-5 rounded-full text-white font-label font-bold tracking-[0.15em] text-sm shadow-[0px_10px_25px_rgba(115,92,0,0.3)] transition-all hover:scale-[1.02] active:scale-95">
+                    START SELECTION
+                </button>
+<button class="font-label text-xs uppercase tracking-[0.2em] text-primary font-bold hover:opacity-70 transition-opacity flex items-center gap-2">
+                    View Selection Guide
+                    <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Decorative Floating Element -->
+<div class="absolute bottom-12 right-12 hidden lg:block max-w-[200px] vellum-overlay p-4 rounded-xl border border-outline-variant/10">
+<p class="font-headline text-xs italic text-secondary leading-relaxed">
+                "We don't just take photographs, we capture the silence between the words."
+            </p>
+</div>
+</main>
+<!-- BottomNavBar (Only on Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#fcf9f8]/80 dark:bg-stone-900/80 backdrop-blur-2xl rounded-t-[1.5rem] border-t border-[#d0c5af]/10 shadow-[0px_-10px_30px_rgba(115,92,0,0.04)]">
+<div class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-stone-500 hover:text-[#735c00] transition-colors">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Selection</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-stone-500 hover:text-[#735c00] transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

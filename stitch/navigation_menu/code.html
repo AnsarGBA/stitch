@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dreamy Captures - Navigation Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#cbc6c0",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed-variant": "#574500",
+              "primary-container": "#d4af37",
+              "outline-variant": "#d0c5af",
+              "tertiary": "#615e59",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e4e2e1",
+              "surface-bright": "#fcf9f8",
+              "secondary-fixed-dim": "#e3c467",
+              "on-primary-fixed": "#241a00",
+              "primary-fixed": "#ffe088",
+              "surface-container": "#f0eded",
+              "on-tertiary-fixed-variant": "#494642",
+              "surface-tint": "#735c00",
+              "surface-container-low": "#f6f3f2",
+              "secondary-container": "#fddd7d",
+              "background": "#fcf9f8",
+              "on-surface": "#1b1c1c",
+              "on-secondary-fixed": "#231b00",
+              "outline": "#7f7663",
+              "on-error": "#ffffff",
+              "secondary-fixed": "#ffe086",
+              "surface": "#fcf9f8",
+              "on-tertiary": "#ffffff",
+              "on-background": "#1b1c1c",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#1d1b18",
+              "primary-fixed-dim": "#e9c349",
+              "inverse-surface": "#303030",
+              "inverse-on-surface": "#f3f0f0",
+              "on-tertiary-container": "#474541",
+              "on-primary-container": "#554300",
+              "secondary": "#735c03",
+              "tertiary-fixed": "#e7e2dc",
+              "surface-variant": "#e4e2e1",
+              "tertiary-container": "#b7b2ad",
+              "primary": "#735c00",
+              "error-container": "#ffdad6",
+              "on-surface-variant": "#4d4635",
+              "inverse-primary": "#e9c349",
+              "error": "#ba1a1a",
+              "surface-container-high": "#eae7e7",
+              "on-secondary-container": "#776008"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-noto-serif { font-family: 'Noto Serif', serif; }
+      .font-manrope { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body overflow-hidden">
+<!-- Blurred Background Content (Simulating the screen behind the menu) -->
+<div class="fixed inset-0 z-0 opacity-40 blur-sm pointer-events-none">
+<div class="grid grid-cols-2 gap-8 p-12 h-full">
+<div class="aspect-[3/4] bg-surface-container rounded-xl"></div>
+<div class="aspect-[3/4] bg-surface-container rounded-xl"></div>
+<div class="aspect-[3/4] bg-surface-container rounded-xl"></div>
+<div class="aspect-[3/4] bg-surface-container rounded-xl"></div>
+</div>
+</div>
+<!-- Navigation Overlay / Drawer Container -->
+<div class="fixed inset-0 z-50 flex">
+<!-- Overlay Dimmer -->
+<div class="absolute inset-0 bg-on-surface/5 backdrop-blur-sm"></div>
+<!-- NavigationDrawer Component -->
+<nav class="relative h-full w-[320px] rounded-r-[2rem] border-r border-outline-variant/10 bg-[#fcf9f8] dark:bg-[#1b1c1c] shadow-[40px_0px_80px_rgba(115,92,0,0.04)] flex flex-col py-12 px-4 transition-all duration-500 ease-in-out">
+<!-- Header Section (Profile) -->
+<div class="mb-12 px-6 flex flex-col items-start gap-4">
+<div class="relative">
+<div class="w-20 h-20 rounded-full border-2 border-primary-container p-1 shadow-lg shadow-primary/10">
+<img alt="User Profile" class="w-full h-full object-cover rounded-full" data-alt="Close up portrait of a sophisticated man with a groomed beard wearing a charcoal blazer, soft studio lighting, professional headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9A8cMylO98gA15lEOPLn_jaOoTTlkLapkbXWyLhiXtUmL0GDNN4xnl0k4VeMP6VZPzsXK2qFc4h_WpAqPFoYiKdySZ3MfofkUiNrDoVLXLA4kWzMWb8Aa_dGsHVWCe_QCGwVKj9X9VqW2WsZFxXYvA6l99h1_GwCKYQ1HO-X0G31Nupx3CuVzbrv0PnXv8QUDFIcXsyfuYFEhPOA8il2SacP__0CATMBYfUlHl3lnx5hJmwBlTsEU8wUmnRvECKJn9549vKyfpd4u"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-gradient-to-tr from-primary to-primary-container w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-white" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h2 class="font-noto-serif text-xl font-medium text-primary">The Archivist</h2>
+<p class="font-manrope tracking-wider uppercase text-[10px] text-secondary/70">Curating Moments</p>
+<div class="mt-2 inline-flex items-center px-2 py-0.5 rounded-full bg-primary-container/10 border border-primary-container/20">
+<span class="font-manrope text-[10px] font-semibold tracking-widest uppercase text-primary">Premium Member</span>
+</div>
+</div>
+</div>
+<!-- Navigation Links Cluster -->
+<div class="flex-1 flex flex-col gap-2">
+<!-- Dashboard (Active State Mapping - Assuming current context is Dashboard view) -->
+<a class="flex items-center gap-4 bg-gradient-to-r from-[#735c00] to-[#d4af37] text-white rounded-xl px-6 py-4 shadow-lg shadow-[#735c00]/20 hover:opacity-100 hover:translate-x-1 transition-all duration-500 ease-in-out group" href="#">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-manrope tracking-wider uppercase text-[12px] font-semibold">Dashboard</span>
+</a>
+<!-- Galleries -->
+<a class="flex items-center gap-4 text-on-surface dark:text-[#e4e2e1] px-6 py-4 opacity-70 hover:opacity-100 hover:translate-x-1 transition-all duration-500 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">photo_library</span>
+<span class="font-manrope tracking-wider uppercase text-[12px]">Galleries</span>
+</a>
+<!-- Selection -->
+<a class="flex items-center gap-4 text-on-surface dark:text-[#e4e2e1] px-6 py-4 opacity-70 hover:opacity-100 hover:translate-x-1 transition-all duration-500 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">auto_awesome</span>
+<span class="font-manrope tracking-wider uppercase text-[12px]">Selection</span>
+</a>
+<!-- Profile -->
+<a class="flex items-center gap-4 text-on-surface dark:text-[#e4e2e1] px-6 py-4 opacity-70 hover:opacity-100 hover:translate-x-1 transition-all duration-500 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">person</span>
+<span class="font-manrope tracking-wider uppercase text-[12px]">Profile</span>
+</a>
+<!-- Settings -->
+<a class="flex items-center gap-4 text-on-surface dark:text-[#e4e2e1] px-6 py-4 opacity-70 hover:opacity-100 hover:translate-x-1 transition-all duration-500 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">settings</span>
+<span class="font-manrope tracking-wider uppercase text-[12px]">Settings</span>
+</a>
+</div>
+<!-- Footer / System Actions -->
+<div class="mt-auto px-6 pt-8 border-t border-outline-variant/10">
+<button class="flex items-center gap-4 text-error opacity-60 hover:opacity-100 transition-all duration-300">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-manrope tracking-wider uppercase text-[12px] font-medium">Sign Out</span>
+</button>
+<div class="mt-8">
+<p class="font-manrope text-[10px] text-outline italic">© 2024 Luminous Editorial</p>
+</div>
+</div>
+</nav>
+<!-- Close Action (Canvas Side) -->
+<div class="flex-1 cursor-pointer flex flex-col items-center justify-start pt-12">
+<button class="bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full shadow-lg shadow-on-surface/5 active:scale-95 duration-300">
+<span class="material-symbols-outlined text-primary">close</span>
+</button>
+</div>
+</div>
+<!-- Main Content Canvas (Hidden by menu overlay but structurally present) -->
+<main class="min-h-screen pt-16 px-6 pb-24 overflow-y-auto">
+<header class="max-w-4xl mx-auto mb-12">
+<h1 class="font-noto-serif text-4xl md:text-5xl font-bold tracking-tight text-on-surface mb-4">The Archive</h1>
+<p class="font-manrope text-lg text-on-surface-variant max-w-lg leading-relaxed">
+                Welcome back, Archivist. Your latest curations are awaiting review.
+            </p>
+</header>
+<!-- Signature Editorial Layout (Visual placeholder) -->
+<section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-7 aspect-[4/5] relative rounded-xl overflow-hidden shadow-2xl shadow-primary/5">
+<img alt="Main Gallery Highlight" class="w-full h-full object-cover" data-alt="Exquisite wedding table setting with gold cutlery, white roses, and flickering candles in a grand ballroom, soft ethereal glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASex_O95cFQxyrfaj5VC0Hb461qE8Q9dDWRFW8BUY1bh8s1NuNseJFjJZYQhcnNChTCV5coHdbO7aE_En9iuweOCIWVmz84TD5t99YYF0KTfRTRJJJ7ogFazZH46drcHC5e5QzvNMRYex6pm0_CL6mtYqvTFxxgSYCoHo7soR35ukdUWcGfgCWp45q2_RNCvIm4u0MSX-9dUhEGP5C7i7vO7NFHeWxC2GD0dVkzjjEziC6-3laNT5HIz-XGND7hczbJHK75jh7H8qT"/>
+<div class="absolute bottom-6 right-6 bg-surface/70 backdrop-blur-xl p-6 rounded-xl border border-outline-variant/10 max-w-xs shadow-xl">
+<h3 class="font-noto-serif text-xl font-semibold mb-1">Elysian Fields</h3>
+<p class="font-manrope text-xs uppercase tracking-widest text-secondary mb-4">Spring Collection 2024</p>
+<button class="w-full py-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-white font-manrope text-xs font-bold tracking-widest uppercase shadow-md active:scale-95 transition-all">View Story</button>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col gap-8">
+<div class="aspect-square bg-surface-container rounded-full p-1 border border-outline-variant/20 overflow-hidden">
+<img alt="Secondary Highlight" class="w-full h-full object-cover rounded-full" data-alt="Blurred silhouette of a couple dancing in a sun-drenched courtyard with classical architecture, golden hour lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpHfJY6NIAsJTi-sWDpZOO2n31nwIejpiC0HaBjGez6X1RdctMeLyQQ_PctLVWLDkuFI-_Ms-QE3OXcnImCBzybdnCnSoYW-ybAc7onL4MSYK5X3wIgmfazlQYvasLnb0kXoTwekpGw2WfEY8mRBhPmwDkvt7plPveeNxCfCudKc6sfw9gLbeCmarGlLYum84RQk6EnJKAteOUsMZtqg0_W9er9Y1NDcVdaUlq6fpz-4xZaIcd4iMXHRJRRi_ATp7qC1v1UEUIJkBW"/>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl">auto_awesome</span>
+<h4 class="font-noto-serif text-2xl font-semibold mb-2 italic">Curator's Choice</h4>
+<p class="font-manrope text-sm text-on-surface-variant leading-relaxed">
+                        Discover the AI-curated highlights from the Sterling-Vance wedding. Our algorithms have pre-selected the most emotional beats for your final review.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-[2.5rem] bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-2xl border-t border-[#d0c5af]/10 shadow-[0px_-10px_30px_rgba(115,92,0,0.05)] flex justify-around items-center h-20 px-8 pb-4">
+<a class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] drop-shadow-[0_0_8px_rgba(212,175,55,0.4)] scale-110" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-manrope text-[10px] font-medium tracking-widest uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#e4e2e1]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined">photo_album</span>
+<span class="font-manrope text-[10px] font-medium tracking-widest uppercase mt-1">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#e4e2e1]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined">star</span>
+<span class="font-manrope text-[10px] font-medium tracking-widest uppercase mt-1">Select</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#e4e2e1]/40 hover:text-[#735c00] transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-manrope text-[10px] font-medium tracking-widest uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

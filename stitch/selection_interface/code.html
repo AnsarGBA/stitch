@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dreamy Captures | Selection Suite</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "outline-variant": "#d0c5af",
+              "on-primary-container": "#554300",
+              "on-secondary-fixed": "#231b00",
+              "secondary": "#735c03",
+              "surface-dim": "#dcd9d9",
+              "surface-container-highest": "#e4e2e1",
+              "surface-container-high": "#eae7e7",
+              "secondary-fixed-dim": "#e3c467",
+              "outline": "#7f7663",
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#f0eded",
+              "primary-container": "#d4af37",
+              "primary-fixed": "#ffe088",
+              "on-tertiary-container": "#474541",
+              "inverse-primary": "#e9c349",
+              "secondary-container": "#fddd7d",
+              "background": "#fcf9f8",
+              "tertiary-fixed": "#e7e2dc",
+              "surface-tint": "#735c00",
+              "secondary-fixed": "#ffe086",
+              "on-primary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "tertiary": "#615e59",
+              "tertiary-container": "#b7b2ad",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "on-secondary-container": "#776008",
+              "surface-container-low": "#f6f3f2",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fcf9f8",
+              "surface": "#fcf9f8",
+              "on-surface": "#1b1c1c",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "primary": "#735c00",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-surface-variant": "#4d4635",
+              "on-secondary-fixed-variant": "#574500",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#303030",
+              "on-background": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .vellum-overlay {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(208, 197, 175, 0.1);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container/30">
+<!-- Top Progress Bar -->
+<div class="fixed top-0 left-0 w-full h-1 bg-surface-container-low z-[60]">
+<div class="h-full gold-gradient shadow-[0px_0px_10px_rgba(115,92,0,0.3)]" style="width: 42%;"></div>
+</div>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 border-b border-[#d0c5af]/20 bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(115,92,0,0.06)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="text-primary transition-all active:scale-95">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-primary font-headline font-bold tracking-widest uppercase text-sm">DREAMY CAPTURES</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8">
+<a class="font-headline font-light tracking-[0.2em] uppercase text-sm text-[#1b1c1c]/60 hover:text-[#d4af37] transition-colors duration-300" href="#">Dashboard</a>
+<a class="font-headline font-light tracking-[0.2em] uppercase text-sm text-[#735c00] border-b border-[#735c00]" href="#">Selection</a>
+<a class="font-headline font-light tracking-[0.2em] uppercase text-sm text-[#1b1c1c]/60 hover:text-[#d4af37] transition-colors duration-300" href="#">Galleries</a>
+</div>
+<span class="material-symbols-outlined text-primary">account_circle</span>
+</div>
+</header>
+<main class="pt-24 pb-32 min-h-screen flex flex-col items-center px-4 max-w-7xl mx-auto">
+<!-- Editorial Header -->
+<div class="text-center mb-10">
+<h1 class="font-headline text-3xl md:text-4xl text-on-surface font-light italic mb-2">Select your favorite moments</h1>
+<p class="font-label text-xs uppercase tracking-[0.2em] text-secondary">Curating your eternal story</p>
+</div>
+<!-- Main Interaction Canvas -->
+<div class="relative w-full max-w-lg aspect-[3/4] md:h-[574px] flex items-center justify-center">
+<!-- Left Swipe Indicator (Ghost) -->
+<div class="absolute -left-12 md:-left-24 top-1/2 -translate-y-1/2 flex flex-col items-center opacity-20 pointer-events-none group-hover:opacity-40 transition-opacity">
+<div class="w-16 h-16 rounded-full border border-error flex items-center justify-center text-error mb-2">
+<span class="material-symbols-outlined text-3xl">close</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-widest text-error">Reject</span>
+</div>
+<!-- The Hero Photo Card -->
+<div class="relative w-full h-full rounded-xl overflow-hidden bg-surface-container shadow-[0px_40px_80px_rgba(115,92,0,0.1)] group">
+<img class="w-full h-full object-cover" data-alt="Stunning cinematic portrait of a bride and groom standing in a sun-drenched meadow at golden hour, soft focus floral foreground, ethereal lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMrX83nU7JXGFDVHxQ3F4WlMCa0PstQaWA7S_J6Z0o0h4hmJqGui_evy6mTOOWjr6sjHPmt_rjnTPPrPo7ZOr7xWY-M2giu0v7mtpcUV17ZwQTuadMbhV8I4ceteCnQocsQwWXZP0GdHk42wB-dKf9q0ITaXj6xMjSLGysIAbmx25AmQDKFmTJ_2d5cL5sE8y-Op7cEzmlKhX4KehXutAmK7fbYhvaasSM6X37L9SAaGIbfzbN-RUZfbo3VIPXfMufYE2Ac3_A6Nvp"/>
+<!-- Zoom Overlay -->
+<button class="absolute top-6 right-6 vellum-overlay w-12 h-12 rounded-full flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-icon="zoom_in">zoom_in</span>
+</button>
+<!-- Status Badge (Floating Vellum) -->
+<div class="absolute bottom-6 left-6 vellum-overlay px-4 py-2 rounded-lg">
+<span class="font-label text-[10px] uppercase tracking-[0.15em] text-primary font-bold">Image #452 of 850</span>
+</div>
+</div>
+<!-- Right Swipe Indicator (Ghost) -->
+<div class="absolute -right-12 md:-right-24 top-1/2 -translate-y-1/2 flex flex-col items-center opacity-20 pointer-events-none group-hover:opacity-40 transition-opacity">
+<div class="w-16 h-16 rounded-full gold-gradient flex items-center justify-center text-white mb-2 shadow-lg">
+<span class="material-symbols-outlined text-3xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-widest text-primary">Select</span>
+</div>
+</div>
+<!-- Elegant Counters & Quick Controls -->
+<div class="mt-12 w-full max-w-2xl">
+<div class="flex flex-wrap justify-center gap-4 mb-8">
+<!-- Counter Chips -->
+<div class="bg-surface-container-low px-6 py-3 rounded-full flex items-center gap-3 border border-outline-variant/10">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary/60">Total</span>
+<span class="font-body font-bold text-on-surface">850</span>
+</div>
+<div class="bg-primary-container/10 px-6 py-3 rounded-full flex items-center gap-3 border border-primary-container/20 shadow-[0_4px_12px_rgba(115,92,0,0.08)]">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-primary font-bold">Selected</span>
+<span class="font-body font-bold text-primary">210</span>
+</div>
+<div class="bg-surface-container px-6 py-3 rounded-full flex items-center gap-3 border border-outline-variant/10">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Rejected</span>
+<span class="font-body font-bold text-on-surface-variant">490</span>
+</div>
+<div class="bg-surface-container-lowest px-6 py-3 rounded-full flex items-center gap-3 border border-outline-variant/15 shadow-sm">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary/60">Pending</span>
+<span class="font-body font-bold text-secondary">150</span>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex justify-center items-center gap-12">
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">undo</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary">Undo Last</span>
+</button>
+<div class="h-12 w-[1px] bg-outline-variant/20"></div>
+<button class="gold-gradient text-white px-10 py-4 rounded-full font-label text-[11px] uppercase tracking-[0.25em] font-bold shadow-lg hover:shadow-primary/20 hover:scale-[1.02] transition-all active:scale-95">
+                    Finish Selection
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-2xl border-t border-[#d0c5af]/20 z-50">
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.1rem]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.1rem]">Selection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.1rem]">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1b1c1c]/40 dark:text-[#fcf9f8]/40" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-[10px] font-semibold uppercase tracking-[0.1rem]">Profile</span>
+</a>
+</nav>
+<!-- Visual Hint (Mobile Only) -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 md:hidden">
+<div class="flex items-center gap-3 bg-on-surface/5 backdrop-blur-md px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-xs text-on-surface/40">swipe_left_alt</span>
+<span class="font-label text-[9px] uppercase tracking-widest text-on-surface/60">Swipe to decide</span>
+<span class="material-symbols-outlined text-xs text-on-surface/40">swipe_right_alt</span>
+</div>
+</div>
+</body></html>

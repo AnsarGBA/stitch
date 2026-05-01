@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Project - Dreamy Captures</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "error": "#ba1a1a",
+              "inverse-surface": "#303030",
+              "tertiary": "#615e59",
+              "on-tertiary-fixed": "#1d1b18",
+              "on-error-container": "#93000a",
+              "on-error": "#ffffff",
+              "primary-fixed": "#ffe088",
+              "on-surface": "#1b1c1c",
+              "surface-container": "#f0eded",
+              "surface": "#fcf9f8",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#554300",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#eae7e7",
+              "on-secondary-container": "#776008",
+              "on-secondary-fixed": "#231b00",
+              "tertiary-fixed-dim": "#cbc6c0",
+              "background": "#fcf9f8",
+              "outline": "#7f7663",
+              "on-surface-variant": "#4d4635",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#494642",
+              "on-tertiary": "#ffffff",
+              "primary": "#735c00",
+              "surface-variant": "#e4e2e1",
+              "inverse-on-surface": "#f3f0f0",
+              "secondary-fixed-dim": "#e3c467",
+              "outline-variant": "#d0c5af",
+              "tertiary-fixed": "#e7e2dc",
+              "surface-container-low": "#f6f3f2",
+              "primary-container": "#d4af37",
+              "inverse-primary": "#e9c349",
+              "surface-bright": "#fcf9f8",
+              "on-tertiary-container": "#474541",
+              "secondary-container": "#fddd7d",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-container": "#b7b2ad",
+              "primary-fixed-dim": "#e9c349",
+              "on-background": "#1b1c1c",
+              "on-secondary-fixed-variant": "#574500",
+              "surface-dim": "#dcd9d9",
+              "surface-container-highest": "#e4e2e1",
+              "secondary-fixed": "#ffe086",
+              "secondary": "#735c03"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-gold-gradient {
+        background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+      }
+      .ghost-border {
+        border: 1px solid rgba(208, 197, 175, 0.15);
+      }
+      .ambient-glow {
+        box-shadow: 0px 20px 40px rgba(115, 92, 0, 0.06);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-[#d0c5af]/15 shadow-[0px_20px_40px_rgba(115,92,0,0.06)] h-16 flex items-center justify-between px-6">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#f0eded] transition-colors duration-300 rounded-full active:scale-95">
+<span class="material-symbols-outlined text-[#735c00]" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline font-light tracking-wide text-[#1b1c1c] text-lg">Create New Project</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<span class="font-['Noto_Serif'] text-xl italic text-[#735c00]">Dreamy Captures</span>
+<div class="flex gap-6">
+<a class="text-[#735c00] font-semibold transition-colors duration-300" href="#">Projects</a>
+<a class="text-[#735c03]/70 hover:text-[#735c00] transition-colors duration-300" href="#">Gallery</a>
+<a class="text-[#735c03]/70 hover:text-[#735c00] transition-colors duration-300" href="#">Clients</a>
+<a class="text-[#735c03]/70 hover:text-[#735c00] transition-colors duration-300" href="#">Settings</a>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-8 max-w-6xl mx-auto">
+<!-- Hero Section Header -->
+<div class="mb-16 mt-8">
+<p class="font-label text-secondary text-xs uppercase tracking-[0.2rem] mb-4">Project Initiation</p>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface font-light leading-tight max-w-2xl">
+                Begin a new <span class="italic text-primary">visual narrative</span> for your clients.
+            </h2>
+</div>
+<!-- Form Layout (Asymmetric Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Image / Editorial Element -->
+<div class="md:col-span-5 space-y-8">
+<div class="relative group">
+<div class="aspect-[4/5] rounded-full overflow-hidden ambient-glow border border-outline-variant/10">
+<img alt="Luxury Wedding Setup" class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-700" data-alt="Dreamy outdoor wedding ceremony setup with white floral arrangements and soft golden hour sunlight filtering through trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZX7IJ4YmN_ogGGZWSY5dvPq56FHXLsk_vw47rkDI_YkiwXYIKII8EZyX6VjfEoYVO89LgV152lqWROToDfFd1cZVZI3F37Yxr5g3xXq6FQkf4ug_Zjk7CnDY_Fm13s97AMzNQ9fk9YDj08pVW1tu_gsmXyMGMuDnKgucyqFyOVzpDBmtVdSsNILHImmMgK7pysnIQH2pF1khaYNUimSHKT32lxRVz1p8vhTgUJPOxYCkI88t81mdo_fHhL5Hev3dBm4DirmpgkmFL"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest/80 backdrop-blur-xl p-8 rounded-xl ghost-border ambient-glow max-w-[240px]">
+<p class="font-headline italic text-primary text-lg mb-2">Artistic Direction</p>
+<p class="font-label text-on-surface-variant text-sm leading-relaxed">Ensure every detail of the digital heirloom matches the elegance of the physical event.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Form Fields -->
+<div class="md:col-span-7 space-y-12">
+<!-- Section 1: Client Information -->
+<section class="space-y-6">
+<div class="flex items-center gap-4 mb-2">
+<span class="font-headline text-2xl text-primary-container italic">01.</span>
+<h3 class="font-label text-sm uppercase tracking-[0.15rem] font-semibold text-on-surface">Client Information</h3>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary mb-1 ml-1">Couple's Names</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant/30 focus:border-primary-container focus:ring-0 rounded-t-xl py-4 px-4 font-body text-on-surface transition-all placeholder:text-on-surface-variant/40" placeholder="e.g., Aria &amp; Ethan" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary mb-1 ml-1">Event Type</label>
+<select class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant/30 focus:border-primary-container focus:ring-0 rounded-t-xl py-4 px-4 font-body text-on-surface transition-all appearance-none">
+<option>Wedding Ceremony</option>
+<option>Engagement Session</option>
+<option>Anniversary</option>
+<option>Editorial Portfolio</option>
+</select>
+</div>
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary mb-1 ml-1">Event Date</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant/30 focus:border-primary-container focus:ring-0 rounded-t-xl py-4 px-4 font-body text-on-surface transition-all" type="date"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Project Settings -->
+<section class="space-y-6">
+<div class="flex items-center gap-4 mb-2">
+<span class="font-headline text-2xl text-primary-container italic">02.</span>
+<h3 class="font-label text-sm uppercase tracking-[0.15rem] font-semibold text-on-surface">Project Settings</h3>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary mb-1 ml-1">Album Title</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant/30 focus:border-primary-container focus:ring-0 rounded-t-xl py-4 px-4 font-body text-on-surface transition-all placeholder:text-on-surface-variant/40" placeholder="e.g., The Summer Wedding Collection" type="text"/>
+</div>
+<div class="relative">
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary mb-1 ml-1">Selection Limit (Photos)</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant/30 focus:border-primary-container focus:ring-0 rounded-t-xl py-4 px-4 font-body text-on-surface transition-all placeholder:text-on-surface-variant/40" placeholder="Optional" type="number"/>
+</div>
+</div>
+</section>
+<!-- Section 3: Access Security -->
+<section class="bg-surface-container-lowest p-8 rounded-xl ghost-border ambient-glow">
+<div class="flex items-center gap-4 mb-6">
+<span class="font-headline text-2xl text-primary-container italic">03.</span>
+<h3 class="font-label text-sm uppercase tracking-[0.15rem] font-semibold text-on-surface">Access Security</h3>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-6">
+<div class="flex-grow w-full">
+<p class="font-body text-sm text-on-surface-variant mb-4">A unique secure code allows clients to access their private gallery. Generate a curated key below.</p>
+<div class="flex items-center gap-4">
+<div class="bg-surface-container-highest px-6 py-3 rounded-lg font-headline text-2xl tracking-[0.5rem] text-primary select-all">
+                                    7F29B4
+                                </div>
+<button class="flex items-center gap-2 text-primary hover:text-primary-container transition-colors font-label text-xs uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="refresh">refresh</span>
+                                    Regenerate
+                                </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Primary Action -->
+<div class="pt-8">
+<button class="bg-gold-gradient w-full md:w-auto px-12 py-5 rounded-full text-white font-label text-sm uppercase tracking-[0.2rem] font-bold shadow-xl hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+                        Initialize Project
+                        <span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-[#fcf9f8]/70 dark:bg-[#1b1c1c]/70 backdrop-blur-xl border-t border-[#d0c5af]/15 shadow-[0px_-10px_30px_rgba(115,92,0,0.04)] rounded-t-[1.5rem]">
+<div class="flex flex-col items-center justify-center text-[#735c00] dark:text-[#d4af37] bg-[#f0eded]/50 dark:bg-[#e4e2e1]/10 rounded-xl px-4 py-1">
+<span class="material-symbols-outlined" data-icon="book_4">book_4</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium">Projects</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 hover:text-[#735c00] transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium">Gallery</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 hover:text-[#735c00] transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium">Clients</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#1b1c1c]/60 dark:text-[#fcf9f8]/60 hover:text-[#735c00] transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-[0.1rem] font-medium">Settings</span>
+</div>
+</nav>
+</body></html>
